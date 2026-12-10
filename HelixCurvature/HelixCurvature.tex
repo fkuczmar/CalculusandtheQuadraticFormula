@@ -15,36 +15,48 @@
 \maketitle
  
 
+
 The curvature of the cylindrical helix
 \[
        {\bf p}(t) = (a \cos\theta, a \sin\theta, b\theta) \, \, \theta\in \mathbb{R}, a,b\geq 0,
 \]
-is a decreasing function of the cylinder's radius $a$, but \emph{not} a decreasing function of $b$. As Michael Vincent noticed, if the height $b$ of the helix at rotation angle $\theta=1$ is held constant, the curvature is a maximum when $a=b$. This seems surprising, particularly if we start increasing the radius of the cylinder from some large initial value. But looking at the extreme cases explains why our intuition fails. For as $a\to 0$, the helix looks more like a vertical line and we would expect its curvature to approach zero. And as $a\to \infty$, the helix looks more like a horizontal line. So the curvature function $\kappa = f(a)$ must have a maximum. The aim of this note is to \emph{see} why the curvature is maximum when $a=b$.
+is a decreasing function of the cylinder's radius $a$. But as Michael Vincent and his students were surprised to discover, the curvature is \emph{not} a decreasing function of $b$. Looking at the extreme cases explains why. For as $a\to 0$, the helix looks more like a vertical line and we would expect its curvature to approach zero. And as $a\to \infty$, the helix looks more like a horizontal line, its curvature also approaching zero. So the curvature function $\kappa = f(a)$ should have a maximum. The aim of this note is to \emph{see} why the curvature is maximum when $a=b$.  % start increasing the cyinder from some large initial value
 
-When Michael and I had previously discussed the curvature of a helix, our conversations always started with drawing a segment on a rectangular sheet of paper. Rolling the paper around a cylinder turns the segment into a helix and our aim had been to express the helix's curvature in terms of its inclination angle $\phi$ and the radius $a$ of the cylinder. But it had never occurred to us to include the radius of curvature in our two-dimensional picture. And figuring out how to consturct this radius seemed like a promising way to explain Michael's observation.
+%The curvature of the cylindrical helix
+%\[
+ %      {\bf p}(t) = (a \cos\theta, a \sin\theta, b\theta) \, \, \theta\in \mathbb{R}, a,b\geq 0,
+%\]
+%is a decreasing function of the cylinder's radius $a$. But as Michael Vincent noticed, the curvature is \emph{not} a decreasing function of $b$. if $b$ is held constant the curvature is a maximum when $a=b$. This surprised Michael and his students. They had expected the curvature to be a decreasing function of $b$. Looking at the extreme cases explains why this intuition fails. For as $a\to 0$, the helix looks more like a vertical line and we would expect its curvature to approach zero. And as $a\to \infty$, the helix looks more like a horizontal line. So the curvature function $\kappa = f(a)$ should have a maximum. The aim of this note is to \emph{see} why the curvature is maximum when $a=b$.  % start increasing the cyinder from some large initial value
+
+% if the height $b$ of the helix at rotation angle $\theta=1$ is held constant. This seemed surprising, particularly if we imagine increasing the radius of large cylinder.
+
+When the authors had previously discussed the curvature of a helix, our conversations had started with drawing a segment inclined at the angle $\phi = \arctan(b/a)$ to the horizontal. Rolling the paper around a cylinder turns the segment into a helix and our aim had been to express the helix's curvature in terms of its inclination angle $\phi$ and the radius $a$ of the cylinder. But we had never thought to include the radius of curvature in our two-dimensional picture. And figuring out how to construct this segment seemed like a promising way to explain Michael's observation.
 
 % inclined at the angle $\phi$ to the horizontal edge of a rectangular sheet of paper (see Figure ??). Rolling the paper around a cylinder turns the segment into a helix. While we had used this idea to find the curvature of the helix geometrically, it had never occured to us to include (or even think about) the radius of curvature as it related to that inclined segment.
 
-To start at the beginning, curvature measures the rate at which the tangent to a curve changes direction relative to distance along the curve. For a plane curve with $s$ the arclength and $\theta$ the angle the forward-pointing tangent makes with a fixed direction, the derivative $d\theta/ds$ measures the signed curvature and $|d\theta/ds|$ the curvature.
+Curvature measures the rate at which the tangent to a curve changes direction relative to arc length along the curve. For a plane curve with arc length function $s$ and $\phi$ the angle between the forward-pointing tangent and a fixed direction, the derivative $d\phi/ds$ measures the signed curvature and $|d\phi/ds|$ the curvature. For a space curve, it is impossible to visualize the rotation angle $\phi$ in the same way; it is generally \emph{not} the angle from some fixed direction to the forward-pointing tangent. And this can make it challenging to visualize the rotation angle.
 
-For a space curve, it is impossible to visualize the rotation angle $\theta$ in the same way; it is \emph{not} the angle from some fixed direction to the forward-pointing tangent. And this obstruction usually makes for challenges in visualizing and understanding the angle.
-
-But for a curve with constant curvature, like a circle in the plane or a cylindrical helix in space, we can replace the derivative $ds/d\theta$ with an average rate of change. In turning once about a circle of radius $a$ meters, for example, the tangent turns through an angle of $2\pi$ radians. So the circle has curvature 
+For a curve with constant curvature, like a circle in the plane or a cylindrical helix in space, we can replace the derivative $d\phi/ds$ with an average rate of change. In turning once about a circle of radius $a$ meters, for example, the tangent turns through $2\pi$ radians. So the circle has curvature 
 \[
- \kappa = \frac{\Delta \theta}{\Delta s} = \frac{2\pi \text{ radians}}{a \text{ meters}} = \frac{1}{a} \text{ radians/meter}.             %\frac{\text{ rad}}{\text{meter}}.
+ \kappa = \frac{\Delta \phi}{\Delta s} = \frac{2\pi \text{ radians}}{a \text{ meters}} = \frac{1}{a} \text{ radians/meter}.             %\frac{\text{ rad}}{\text{meter}}.
 \]
-Or in moving $a$ meters around a circle of radius $a$ the radius, and therefore the tangent (always perpendicular to the radius), each turns through an angle of one radian, an effective way to remind students of what it means to measure an angle in radians.
+%Or in moving $a$ meters around a circle of radius $a$, the radius, and therefore the tangent (always perpendicular to the radius), each turns through an angle of one radian, an effective way to remind students of what it means to measure an angle in radians.
 
-A similar method works for computing the curvature of a cylindrical helix, but the challenge is to determine the rotation angle of the forward-pointing tangent as it turns once around the helix. Most students the angle is $2\pi$, even with physical models of two cylindrical helices, one with a steep pitch on cylinder five-feet tall with a six-inch diameter, another with a pitch of about $\pi/4$ radians following the seam of a Quaker oats container. This seems reasonable because one turn about the helix returns each tangent to its original orientation.
+%A similar method works for computing the curvature of a cylindrical helix, %, even with physical models of two cylindrical helices, one with a steep pitch on cylinder five-feet tall with a six-inch diameter, another with a pitch of about $\pi/4$ radians following the seam of a Quaker oats container. This seems reasonable because one turn about the helix returns each tangent to its original orientation.
 
-But both angles fall short of $2\pi$, the one with the steep pitch significantly more so. To get a feel for this, hold a second copy of the tangent vector, this one with its tail pinned at a fixed point. Now turn this pinned vector, keeping it parallel to the sliding tangent at all times, and you can feel the pinned vector turn through a small angle, significantly less than $2\pi$, in one turn of the steep helix. 
-
-NEED TO MODIFY THE REST. THIS IS ALL I HAVE FOR NOW.
-
-********************************************************
+For a cylindrical helix the challenge is to determine the rotation angle of the forward-pointing tangent in one turn of the helix. Intuition might suggest the angle is $2\pi$ because one turn about the helix returns the tangent to its original orientation. To see otherwise, it helps to hold a second copy of the tangent vector, this one with its tail pinned at a fixed point. Turning this pinned vector while keeping it parallel to the sliding tangent, suggests the pinned vector turns through a smaller angle, particularly for a steeply-pitched helix.
 
 
-we can focus on the rotational motion of the tangent by pinning its tail and changing only its direction as another copy slides along the helix. Keeping the length of the pinned tangent vector fixed, its t
+%, even with physical models of two cylindrical helices, one with a steep pitch on cylinder five-feet tall with a six-inch diameter, another with a pitch of about $\pi/4$ radians following the seam of a Quaker oats container. This seems reasonable because one turn about the helix returns each tangent to its original orientation.
+
+%But both angles fall short of $2\pi$, the one with the steep pitch significantly more so. To get a feel for this, hold a second copy of the tangent vector, this one with its tail pinned at a fixed point. Now turn this pinned vector, keeping it parallel to the sliding tangent at all times, and you can feel the pinned vector turn through a small angle, significantly less than $2\pi$, in one turn of the steep helix. 
+
+%NEED TO MODIFY THE REST. THIS IS ALL I HAVE FOR NOW.
+
+%********************************************************
+
+
+%we can focus on the rotational motion of the tangent by pinning its tail and changing only its direction as another copy slides along the helix. Keeping the length of the pinned tangent vector fixed, its t
 
 
 
